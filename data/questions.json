@@ -1,0 +1,29 @@
+{
+  "groups": ["ИС-201", "ИС-202", "ИС-203", "ИС-204", "ИС-205", "ИС-206"],
+  "subjects": ["Программное обеспечение"],
+  "_comment": "Полный банк из 100 вопросов генерируется в js/questions-data.js. Для редактирования измените шаблоны там или добавьте вопросы ниже.",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Основы программирования",
+      "text": "Что такое переменная?",
+      "answers": [
+        { "text": "Именованная область памяти для данных", "correct": true },
+        { "text": "Тип цикла", "correct": false },
+        { "text": "Оператор", "correct": false },
+        { "text": "Класс", "correct": false }
+      ]
+    },
+    {
+      "id": "q2",
+      "topic": "SQL",
+      "text": "Что такое SQL?",
+      "answers": [
+        { "text": "Structured Query Language", "correct": true },
+        { "text": "Simple Query Logic", "correct": false },
+        { "text": "System Query", "correct": false },
+        { "text": "Software Link", "correct": false }
+      ]
+    }
+  ]
+}
